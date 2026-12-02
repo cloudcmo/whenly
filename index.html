@@ -1219,7 +1219,9 @@ function shareTaunt(pct) { const band = scoreBand(pct); return pickFresh('share_
 //  STATE
 // ══════════════════════════════════════════════
 const realTodayISO  = new Date().toISOString().slice(0, 10);
-const urlDate       = new URLSearchParams(location.search).get('date');
+// A future ?date= is ignored, so upcoming questions can't be previewed.
+const urlDateRaw    = new URLSearchParams(location.search).get('date');
+const urlDate       = urlDateRaw && urlDateRaw <= realTodayISO ? urlDateRaw : null;
 const isArchiveMode = !!(urlDate && urlDate !== realTodayISO);
 const todayISO      = urlDate || realTodayISO;
 
@@ -1309,11 +1311,19 @@ async function fetchQuestions() {
     // Filter rows matching today's date
     const todayRows = rows.filter(r => r.date && r.date.trim() === todayISO);
     if (todayRows.length === 0) {
-      // Fall back to most recent available date
-      const dates = [...new Set(rows.map(r => r.date).filter(Boolean))].sort();
-      const latest = dates[dates.length - 1];
-      const fallbackRows = rows.filter(r => r.date === latest);
-      questions = fallbackRows.map(rowToQuestion);
+      // No questions for today (the sheet has run dry). Never reach forward
+      // into future days, and don't repeat yesterday (it looks stuck): replay
+      // a day from at least two months ago, a different one each day.
+      const past = [...new Set(rows.map(r => (r.date || '').trim()).filter(d => d && d < todayISO))].sort();
+      const cutoff = new Date(Date.parse(todayISO) - 60 * 864e5).toISOString().slice(0, 10);
+      const old = past.filter(d => d <= cutoff);
+      let pick = past[past.length - 1];
+      if (old.length) {
+        let h = 0;
+        for (const c of todayISO) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+        pick = old[h % old.length];
+      }
+      questions = rows.filter(r => (r.date || '').trim() === pick).map(rowToQuestion);
     } else {
       questions = todayRows.map(rowToQuestion);
     }
