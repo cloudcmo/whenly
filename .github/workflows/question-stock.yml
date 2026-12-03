@@ -1,0 +1,59 @@
+name: Whenly question stock check
+
+# Whenly reads its questions live from the Google Sheet. If the sheet runs
+# dry the game quietly replays old days, which players notice before we do
+# (Dec 2026: three days of the same questions). This checks the published
+# sheet once a day and opens an issue, which alerts Carl in the GitHub app,
+# when fewer than MIN_DAYS days of questions are left. Runs on GitHub's free
+# runners: no Netlify deploy, no API credits.
+on:
+  schedule:
+    - cron: "17 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+env:
+  MIN_DAYS: "14"
+  SHEET_CSV_URL: "https://docs.google.com/spreadsheets/d/e/2PACX-1vRKuWEwG1PTSq_Dw__0dwml7T-1tyo7803kRMp_-SMlyxflp1x4MjUZw9HNUKfUysfwoPtOAjLrIwHn/pub?output=csv"
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Count days of questions left
+        id: count
+        run: |
+          curl -sSL "$SHEET_CSV_URL" -o sheet.csv
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import csv, datetime, os
+          today = datetime.datetime.now(datetime.timezone.utc).date()
+          days = {}
+          with open("sheet.csv", newline="", encoding="utf-8") as f:
+              for r in csv.DictReader(f):
+                  d, q = (r.get("date") or "").strip(), (r.get("question") or "").strip()
+                  if d and q:
+                      days[d] = days.get(d, 0) + 1
+          left, last, d = 0, None, today
+          while days.get(d.isoformat(), 0) >= 3:
+              left += 1; last = d.isoformat(); d += datetime.timedelta(days=1)
+          print(f"left={left}")
+          print(f"last={last or 'none'}")
+          print(f"first_gap={d.isoformat()}")
+          PY
+          cat "$GITHUB_OUTPUT"
+
+      - name: Open an issue if stock is low
+        if: ${{ fromJSON(steps.count.outputs.left) < fromJSON(env.MIN_DAYS) }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LEFT: ${{ steps.count.outputs.left }}
+          LAST: ${{ steps.count.outputs.last }}
+          GAP: ${{ steps.count.outputs.first_gap }}
+        run: |
+          TITLE="Whenly questions running out"
+          if gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "$TITLE in:title" --json number --jq 'length' | grep -qv '^0$'; then
+            echo "Issue already open."; exit 0
+          fi
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITLE" --body "Only $LEFT day(s) of Whenly questions left in the sheet (last full day: $LAST). The first empty day is $GAP. Add the next batch to whenly-question-drafts.json, then run npm run draft-questions and npm run add-images. Close this issue once it's done."

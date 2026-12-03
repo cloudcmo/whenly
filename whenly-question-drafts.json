@@ -3454,5 +3454,1760 @@
     "min": 1969,
     "max": 1993,
     "explainer": "Three million years into deep space, with a curry and a hologram."
+  },
+  {
+    "date": "2026-12-01",
+    "category": "Film",
+    "question": "\"Skyfall\", the James Bond film, was released.",
+    "answer": 2012,
+    "min": 1996,
+    "max": 2018,
+    "explainer": "Adele's theme, the Aston Martin, and Judi Dench's farewell as M."
+  },
+  {
+    "date": "2026-12-01",
+    "category": "Gadgets",
+    "question": "Amstrad launched its CPC 464 home computer, with a built-in tape deck.",
+    "answer": 1984,
+    "min": 1965,
+    "max": 1992,
+    "explainer": "Alan Sugar's all-in-one. Plug it in and wait ten minutes for a game to load."
+  },
+  {
+    "date": "2026-12-01",
+    "category": "TV",
+    "question": "\"Red Dwarf\", the sci-fi sitcom, first aired.",
+    "answer": 1988,
+    "min": 1969,
+    "max": 1993,
+    "explainer": "Three million years into deep space, with a curry and a hologram."
+  },
+  {
+    "date": "2026-12-02",
+    "category": "Film",
+    "question": "\"Skyfall\", the James Bond film, was released.",
+    "answer": 2012,
+    "min": 1996,
+    "max": 2018,
+    "explainer": "Adele's theme, the Aston Martin, and Judi Dench's farewell as M."
+  },
+  {
+    "date": "2026-12-02",
+    "category": "Gadgets",
+    "question": "Amstrad launched its CPC 464 home computer, with a built-in tape deck.",
+    "answer": 1984,
+    "min": 1965,
+    "max": 1992,
+    "explainer": "Alan Sugar's all-in-one. Plug it in and wait ten minutes for a game to load."
+  },
+  {
+    "date": "2026-12-02",
+    "category": "TV",
+    "question": "\"Red Dwarf\", the sci-fi sitcom, first aired.",
+    "answer": 1988,
+    "min": 1969,
+    "max": 1993,
+    "explainer": "Three million years into deep space, with a curry and a hologram."
+  },
+  {
+    "date": "2026-12-03",
+    "category": "Sport",
+    "question": "Boris Becker became Wimbledon's youngest men's champion, aged 17.",
+    "answer": 1985,
+    "min": 1981,
+    "max": 2004,
+    "explainer": "Unseeded, and diving all over Centre Court."
+  },
+  {
+    "date": "2026-12-03",
+    "category": "Motors",
+    "question": "The three-wheeled Reliant Robin was launched.",
+    "answer": 1973,
+    "min": 1956,
+    "max": 1982,
+    "explainer": "Prone to tipping over on corners, if Top Gear is to be believed."
+  },
+  {
+    "date": "2026-12-03",
+    "category": "TV",
+    "question": "\"Dragons' Den\" first aired.",
+    "answer": 2005,
+    "min": 1986,
+    "max": 2012,
+    "explainer": "I'm out. Business plans shredded in a warehouse."
+  },
+  {
+    "date": "2026-12-04",
+    "category": "Magazines",
+    "question": "Hello! magazine launched in Britain.",
+    "answer": 1988,
+    "min": 1981,
+    "max": 2011,
+    "explainer": "Celebrities at home, always smiling, usually on a staircase."
+  },
+  {
+    "date": "2026-12-04",
+    "category": "Food & Drink",
+    "question": "Nando's opened its first British restaurant, in Ealing.",
+    "answer": 1992,
+    "min": 1972,
+    "max": 1997,
+    "explainer": "Peri-peri chicken, and a lot of arguing over how hot to go."
+  },
+  {
+    "date": "2026-12-04",
+    "category": "Culture",
+    "question": "Fidget spinners became the playground craze.",
+    "answer": 2017,
+    "min": 2002,
+    "max": 2026,
+    "explainer": "Banned from classrooms within weeks."
+  },
+  {
+    "date": "2026-12-05",
+    "category": "Music",
+    "question": "Led Zeppelin released their fourth album, with \"Stairway to Heaven\".",
+    "answer": 1971,
+    "min": 1953,
+    "max": 1978,
+    "explainer": "No guitar shop has let anyone play it since."
+  },
+  {
+    "date": "2026-12-05",
+    "category": "Sport",
+    "question": "Barry McGuigan won the world featherweight title at Loftus Road.",
+    "answer": 1985,
+    "min": 1980,
+    "max": 2004,
+    "explainer": "His dad sang Danny Boy before the fight."
+  },
+  {
+    "date": "2026-12-05",
+    "category": "Shops",
+    "question": "Lidl opened its first stores in Britain.",
+    "answer": 1994,
+    "min": 1978,
+    "max": 2003,
+    "explainer": "And with it, the middle aisle. Nobody needs a welding mask, but there it was."
+  },
+  {
+    "date": "2026-12-06",
+    "category": "Film",
+    "question": "Roger Moore made his debut as James Bond in \"Live and Let Die\".",
+    "answer": 1973,
+    "min": 1951,
+    "max": 1979,
+    "explainer": "Paul McCartney did the theme. Moore did the eyebrow."
+  },
+  {
+    "date": "2026-12-06",
+    "category": "Toys",
+    "question": "Sindy, Britain's answer to Barbie, was launched.",
+    "answer": 1963,
+    "min": 1954,
+    "max": 1980,
+    "explainer": "The doll you love to dress, made by Pedigree."
+  },
+  {
+    "date": "2026-12-06",
+    "category": "Radio",
+    "question": "\"The Hitchhiker's Guide to the Galaxy\" was first broadcast, on Radio 4.",
+    "answer": 1978,
+    "min": 1971,
+    "max": 1993,
+    "explainer": "Don't panic. The answer is 42."
+  },
+  {
+    "date": "2026-12-07",
+    "category": "Money",
+    "question": "The pound coin came into circulation.",
+    "answer": 1983,
+    "min": 1959,
+    "max": 1987,
+    "explainer": "Thick, brassy, and a lot heavier in the pocket than a pound note."
+  },
+  {
+    "date": "2026-12-07",
+    "category": "Music",
+    "question": "The Rolling Stones released \"(I Can't Get No) Satisfaction\".",
+    "answer": 1965,
+    "min": 1947,
+    "max": 1970,
+    "explainer": "Keith Richards dreamt the riff, so the story goes."
+  },
+  {
+    "date": "2026-12-07",
+    "category": "Sport",
+    "question": "Kevin Keegan told Sky he would 'love it' if Newcastle beat Manchester United to the title.",
+    "answer": 1996,
+    "min": 1992,
+    "max": 2015,
+    "explainer": "They didn't."
+  },
+  {
+    "date": "2026-12-08",
+    "category": "Food & Drink",
+    "question": "Mackintosh's launched the Toffee Crisp.",
+    "answer": 1963,
+    "min": 1958,
+    "max": 1982,
+    "explainer": "Toffee, crispy cereal and chocolate, first made in Halifax."
+  },
+  {
+    "date": "2026-12-08",
+    "category": "TV",
+    "question": "\"Grand Designs\" first aired, with Kevin McCloud.",
+    "answer": 1999,
+    "min": 1991,
+    "max": 2019,
+    "explainer": "Over budget, behind schedule, and somebody always pregnant."
+  },
+  {
+    "date": "2026-12-08",
+    "category": "Culture",
+    "question": "Tim Peake became the first British astronaut to visit the International Space Station.",
+    "answer": 2015,
+    "min": 1990,
+    "max": 2020,
+    "explainer": "He ran the London Marathon on a treadmill up there."
+  },
+  {
+    "date": "2026-12-09",
+    "category": "Music",
+    "question": "Pink Floyd released \"The Dark Side of the Moon\".",
+    "answer": 1973,
+    "min": 1956,
+    "max": 1982,
+    "explainer": "A prism on the cover, and the best part of a thousand weeks in the American album charts."
+  },
+  {
+    "date": "2026-12-09",
+    "category": "Sport",
+    "question": "Stuart Broad took 8 for 15 as Australia were all out for 60 at Trent Bridge.",
+    "answer": 2015,
+    "min": 1992,
+    "max": 2019,
+    "explainer": "Hand over his mouth after every wicket. All over before lunch."
+  },
+  {
+    "date": "2026-12-09",
+    "category": "Shops",
+    "question": "Lush opened its first shop, in Poole.",
+    "answer": 1995,
+    "min": 1973,
+    "max": 2001,
+    "explainer": "You can smell one from three streets away."
+  },
+  {
+    "date": "2026-12-10",
+    "category": "Weather",
+    "question": "Michael Fish told viewers not to worry about a hurricane, hours before the Great Storm.",
+    "answer": 1987,
+    "min": 1968,
+    "max": 1997,
+    "explainer": "Fifteen million trees came down overnight."
+  },
+  {
+    "date": "2026-12-10",
+    "category": "Adverts",
+    "question": "Heineken first claimed to refresh the parts other beers cannot reach.",
+    "answer": 1974,
+    "min": 1951,
+    "max": 1980,
+    "explainer": "A slogan so good it was still being parodied decades later."
+  },
+  {
+    "date": "2026-12-10",
+    "category": "Film",
+    "question": "\"Mary Poppins\" was released.",
+    "answer": 1964,
+    "min": 1946,
+    "max": 1974,
+    "explainer": "Julie Andrews, a spoonful of sugar, and Dick Van Dyke's accent."
+  },
+  {
+    "date": "2026-12-11",
+    "category": "Shops",
+    "question": "Poundland opened its first shop, in Burton upon Trent.",
+    "answer": 1990,
+    "min": 1970,
+    "max": 1994,
+    "explainer": "Everything a pound. For years, it really was."
+  },
+  {
+    "date": "2026-12-11",
+    "category": "Music",
+    "question": "Madness released \"One Step Beyond\".",
+    "answer": 1979,
+    "min": 1971,
+    "max": 1994,
+    "explainer": "Hey you! Don't watch that, watch this!"
+  },
+  {
+    "date": "2026-12-11",
+    "category": "Sport",
+    "question": "Second Division Sunderland beat mighty Leeds in the FA Cup final.",
+    "answer": 1973,
+    "min": 1951,
+    "max": 1981,
+    "explainer": "Jim Montgomery's double save, then Bob Stokoe's run across the pitch in his trilby."
+  },
+  {
+    "date": "2026-12-12",
+    "category": "Motors",
+    "question": "Ford launched the Capri.",
+    "answer": 1969,
+    "min": 1945,
+    "max": 1973,
+    "explainer": "The car you always promised yourself."
+  },
+  {
+    "date": "2026-12-12",
+    "category": "Radio",
+    "question": "LBC became Britain's first legal commercial radio station.",
+    "answer": 1973,
+    "min": 1951,
+    "max": 1979,
+    "explainer": "London talk radio, beating Capital Radio on air by a week."
+  },
+  {
+    "date": "2026-12-12",
+    "category": "Sport",
+    "question": "David Beckham scored from the halfway line against Wimbledon.",
+    "answer": 1996,
+    "min": 1976,
+    "max": 2004,
+    "explainer": "On the first day of the season. A star was born."
+  },
+  {
+    "date": "2026-12-13",
+    "category": "Gadgets",
+    "question": "The first iPad went on sale in Britain.",
+    "answer": 2010,
+    "min": 2003,
+    "max": 2026,
+    "explainer": "Just a big iPhone, people said. Then everyone bought one."
+  },
+  {
+    "date": "2026-12-13",
+    "category": "TV",
+    "question": "\"Gogglebox\" first aired on Channel 4.",
+    "answer": 2013,
+    "min": 1994,
+    "max": 2018,
+    "explainer": "Watching people watch telly. And it turned out to be brilliant."
+  },
+  {
+    "date": "2026-12-13",
+    "category": "Culture",
+    "question": "The Ice Bucket Challenge took over social media.",
+    "answer": 2014,
+    "min": 1999,
+    "max": 2026,
+    "explainer": "Cold water over the head, for charity. Everyone got nominated."
+  },
+  {
+    "date": "2026-12-14",
+    "category": "Motors",
+    "question": "The Ford Sierra replaced the Cortina, its jelly-mould shape shocking the nation.",
+    "answer": 1982,
+    "min": 1962,
+    "max": 1988,
+    "explainer": "Too curvy for some. Then everyone wanted an XR4i."
+  },
+  {
+    "date": "2026-12-14",
+    "category": "Sport",
+    "question": "Southampton, from the Second Division, beat Manchester United in the FA Cup final.",
+    "answer": 1976,
+    "min": 1960,
+    "max": 1982,
+    "explainer": "Bobby Stokes scored the only goal."
+  },
+  {
+    "date": "2026-12-14",
+    "category": "Music",
+    "question": "The Beatles released \"Abbey Road\".",
+    "answer": 1969,
+    "min": 1945,
+    "max": 1973,
+    "explainer": "Four Beatles on a zebra crossing. Tourists still hold up the traffic."
+  },
+  {
+    "date": "2026-12-15",
+    "category": "Gadgets",
+    "question": "The BBC Micro computer went on sale.",
+    "answer": 1981,
+    "min": 1975,
+    "max": 2003,
+    "explainer": "Beige, sturdy, and in every school computer room in the land."
+  },
+  {
+    "date": "2026-12-15",
+    "category": "Sport",
+    "question": "Geraint Thomas won the Tour de France.",
+    "answer": 2018,
+    "min": 2003,
+    "max": 2026,
+    "explainer": "The first Welshman to do it."
+  },
+  {
+    "date": "2026-12-15",
+    "category": "Music",
+    "question": "Shakin' Stevens was the Christmas number one with \"Merry Christmas Everyone\".",
+    "answer": 1985,
+    "min": 1965,
+    "max": 1993,
+    "explainer": "Snow, a sleigh ride and a double-denim Christmas."
+  },
+  {
+    "date": "2026-12-16",
+    "category": "Sport",
+    "question": "The first ever parkrun took place, in Bushy Park.",
+    "answer": 2004,
+    "min": 1997,
+    "max": 2026,
+    "explainer": "Thirteen runners. Now hundreds of thousands every Saturday morning."
+  },
+  {
+    "date": "2026-12-16",
+    "category": "Food & Drink",
+    "question": "McVitie's launched Hobnobs.",
+    "answer": 1985,
+    "min": 1962,
+    "max": 1991,
+    "explainer": "Oaty, crunchy, and the undisputed champion of the dunk."
+  },
+  {
+    "date": "2026-12-16",
+    "category": "Music",
+    "question": "Bob the Builder was the Christmas number one with \"Can We Fix It?\".",
+    "answer": 2000,
+    "min": 1993,
+    "max": 2019,
+    "explainer": "Yes we can! It beat Westlife to the top spot."
+  },
+  {
+    "date": "2026-12-17",
+    "category": "Sport",
+    "question": "Aston Villa won the European Cup, beating Bayern Munich in Rotterdam.",
+    "answer": 1982,
+    "min": 1974,
+    "max": 1997,
+    "explainer": "Peter Withe's goal went in off the post."
+  },
+  {
+    "date": "2026-12-17",
+    "category": "Film",
+    "question": "\"Home Alone\" was released.",
+    "answer": 1990,
+    "min": 1980,
+    "max": 2008,
+    "explainer": "Kevin, the paint tins, and that aftershave scream."
+  },
+  {
+    "date": "2026-12-17",
+    "category": "Adverts",
+    "question": "The Oxo family adverts began, with Lynda Bellingham as the mum.",
+    "answer": 1983,
+    "min": 1975,
+    "max": 1999,
+    "explainer": "Sixteen years of gravy, teenage strops and Sunday dinners."
+  },
+  {
+    "date": "2026-12-18",
+    "category": "Music",
+    "question": "Slade released \"Merry Xmas Everybody\".",
+    "answer": 1973,
+    "min": 1968,
+    "max": 1991,
+    "explainer": "It's Christmas! Noddy Holder's yell has been played every December since."
+  },
+  {
+    "date": "2026-12-18",
+    "category": "Brands",
+    "question": "Smoking was banned in pubs and restaurants in England.",
+    "answer": 2007,
+    "min": 1989,
+    "max": 2016,
+    "explainer": "Suddenly you could smell what pubs really smelt like."
+  },
+  {
+    "date": "2026-12-18",
+    "category": "Sport",
+    "question": "Archie Gemmill scored his wonder goal for Scotland against the Netherlands at the World Cup.",
+    "answer": 1978,
+    "min": 1971,
+    "max": 1993,
+    "explainer": "Weaving through the Dutch defence. Later immortalised in Trainspotting."
+  },
+  {
+    "date": "2026-12-19",
+    "category": "Motors",
+    "question": "BMW launched the new MINI.",
+    "answer": 2001,
+    "min": 1981,
+    "max": 2005,
+    "explainer": "Bigger, German-owned, and somehow still very British."
+  },
+  {
+    "date": "2026-12-19",
+    "category": "Music",
+    "question": "The Human League were the Christmas number one with \"Don't You Want Me\".",
+    "answer": 1981,
+    "min": 1964,
+    "max": 1988,
+    "explainer": "Sheffield synth-pop, and a cocktail bar."
+  },
+  {
+    "date": "2026-12-19",
+    "category": "Sport",
+    "question": "Shane Warne bowled Mike Gatting with the 'Ball of the Century'.",
+    "answer": 1993,
+    "min": 1985,
+    "max": 2008,
+    "explainer": "His first ball in an Ashes Test. Gatting is still working out what happened."
+  },
+  {
+    "date": "2026-12-20",
+    "category": "Film",
+    "question": "\"Elf\" was released.",
+    "answer": 2003,
+    "min": 1996,
+    "max": 2026,
+    "explainer": "Will Ferrell in yellow tights. Son of a nutcracker!"
+  },
+  {
+    "date": "2026-12-20",
+    "category": "Shops",
+    "question": "Woolworths went into administration.",
+    "answer": 2008,
+    "min": 1987,
+    "max": 2016,
+    "explainer": "No more pick 'n' mix. The high street lost an old friend."
+  },
+  {
+    "date": "2026-12-20",
+    "category": "Sport",
+    "question": "England won a World Cup penalty shoot-out for the first time, against Colombia.",
+    "answer": 2018,
+    "min": 2000,
+    "max": 2026,
+    "explainer": "Eric Dier slotted it. Waistcoats sold out."
+  },
+  {
+    "date": "2026-12-21",
+    "category": "TV",
+    "question": "BBC Children in Need held its first telethon.",
+    "answer": 1980,
+    "min": 1972,
+    "max": 2000,
+    "explainer": "Terry Wogan hosted. Pudsey Bear joined five years later."
+  },
+  {
+    "date": "2026-12-21",
+    "category": "Motors",
+    "question": "Vauxhall launched the Cavalier.",
+    "answer": 1975,
+    "min": 1966,
+    "max": 1993,
+    "explainer": "The company car of choice for a generation of sales reps."
+  },
+  {
+    "date": "2026-12-21",
+    "category": "Music",
+    "question": "Pink Floyd were the Christmas number one with \"Another Brick in the Wall (Part 2)\".",
+    "answer": 1979,
+    "min": 1954,
+    "max": 1984,
+    "explainer": "A school choir from Islington, singing about not needing education."
+  },
+  {
+    "date": "2026-12-22",
+    "category": "Gadgets",
+    "question": "The Nintendo Wii went on sale in Britain.",
+    "answer": 2006,
+    "min": 1999,
+    "max": 2023,
+    "explainer": "Wii Sports bowling on Christmas Day, and the odd telly hit by a flying remote."
+  },
+  {
+    "date": "2026-12-22",
+    "category": "Music",
+    "question": "Mariah Carey released \"All I Want for Christmas Is You\".",
+    "answer": 1994,
+    "min": 1973,
+    "max": 2000,
+    "explainer": "Now back every year, like the Coca-Cola lorry."
+  },
+  {
+    "date": "2026-12-22",
+    "category": "Sport",
+    "question": "Shergar won the Derby by ten lengths.",
+    "answer": 1981,
+    "min": 1973,
+    "max": 2002,
+    "explainer": "The widest winning margin in the race's history."
+  },
+  {
+    "date": "2026-12-23",
+    "category": "Sport",
+    "question": "Desert Orchid won the Cheltenham Gold Cup, in mud and snow.",
+    "answer": 1989,
+    "min": 1985,
+    "max": 2012,
+    "explainer": "The grey that everyone loved."
+  },
+  {
+    "date": "2026-12-23",
+    "category": "Music",
+    "question": "The Spice Girls were the Christmas number one with \"2 Become 1\".",
+    "answer": 1996,
+    "min": 1976,
+    "max": 2004,
+    "explainer": "The first of three Christmas number ones in a row."
+  },
+  {
+    "date": "2026-12-23",
+    "category": "Brands",
+    "question": "National Lottery scratchcards went on sale.",
+    "answer": 1995,
+    "min": 1991,
+    "max": 2013,
+    "explainer": "A coin, a silver panel, and very nearly always nothing."
+  },
+  {
+    "date": "2026-12-24",
+    "category": "Food & Drink",
+    "question": "Hooch alcoholic lemonade went on sale, kicking off the alcopop boom.",
+    "answer": 1995,
+    "min": 1976,
+    "max": 2003,
+    "explainer": "A grumpy lemon on the bottle, and a moral panic in the papers."
+  },
+  {
+    "date": "2026-12-24",
+    "category": "Theatre",
+    "question": "\"The Rocky Horror Show\" opened at the Royal Court Theatre.",
+    "answer": 1973,
+    "min": 1956,
+    "max": 1982,
+    "explainer": "Let's do the Time Warp again."
+  },
+  {
+    "date": "2026-12-24",
+    "category": "TV",
+    "question": "Dirty Den handed Angie the divorce papers in an EastEnders Christmas Day episode watched by 30 million.",
+    "answer": 1986,
+    "min": 1968,
+    "max": 1996,
+    "explainer": "Merry Christmas, Ange. Still the biggest audience for any UK soap episode."
+  },
+  {
+    "date": "2026-12-25",
+    "category": "TV",
+    "question": "The Queen's Christmas message was shown on television for the first time.",
+    "answer": 1957,
+    "min": 1939,
+    "max": 1964,
+    "explainer": "Before then it was on the radio only. It went out live."
+  },
+  {
+    "date": "2026-12-25",
+    "category": "TV",
+    "question": "The Morecambe and Wise Christmas Show drew one of the biggest audiences in British TV history.",
+    "answer": 1977,
+    "min": 1956,
+    "max": 1981,
+    "explainer": "Bring me sunshine. Christmas Day wasn't Christmas Day without them."
+  },
+  {
+    "date": "2026-12-25",
+    "category": "Adverts",
+    "question": "John Lewis's Christmas advert starred Monty the Penguin.",
+    "answer": 2014,
+    "min": 1997,
+    "max": 2021,
+    "explainer": "A boy, his penguin, and a girlfriend for Christmas. Tissues needed."
+  },
+  {
+    "date": "2026-12-26",
+    "category": "Sport",
+    "question": "Ian Woosnam won the Masters at Augusta.",
+    "answer": 1991,
+    "min": 1983,
+    "max": 2011,
+    "explainer": "The little Welshman holed the putt for a green jacket."
+  },
+  {
+    "date": "2026-12-26",
+    "category": "Online",
+    "question": "Wikipedia went online.",
+    "answer": 2001,
+    "min": 1991,
+    "max": 2019,
+    "explainer": "The encyclopedia anyone can edit, and settler of a million pub arguments."
+  },
+  {
+    "date": "2026-12-26",
+    "category": "TV",
+    "question": "\"The Snowman\" was first shown on television, on Boxing Day.",
+    "answer": 1982,
+    "min": 1959,
+    "max": 1986,
+    "explainer": "Raymond Briggs's wordless story, and a choirboy walking in the air."
+  },
+  {
+    "date": "2026-12-27",
+    "category": "Theatre",
+    "question": "\"The Phantom of the Opera\" opened in the West End.",
+    "answer": 1986,
+    "min": 1969,
+    "max": 1991,
+    "explainer": "Michael Crawford, a white mask and a falling chandelier."
+  },
+  {
+    "date": "2026-12-27",
+    "category": "Brands",
+    "question": "Chip and PIN became compulsory for card payments in the UK.",
+    "answer": 2006,
+    "min": 1984,
+    "max": 2012,
+    "explainer": "Introduced on Valentine's Day. No more signing the back of the slip."
+  },
+  {
+    "date": "2026-12-27",
+    "category": "TV",
+    "question": "Only Fools and Horses' 'Time on Our Hands', in which the Trotters become millionaires, drew 24 million viewers.",
+    "answer": 1996,
+    "min": 1987,
+    "max": 2013,
+    "explainer": "This time next year, we'll be millionaires. And they were."
+  },
+  {
+    "date": "2026-12-28",
+    "category": "Music",
+    "question": "Boney M were the Christmas number one with \"Mary's Boy Child – Oh My Lord\".",
+    "answer": 1978,
+    "min": 1963,
+    "max": 1986,
+    "explainer": "One of the best-selling singles in UK chart history."
+  },
+  {
+    "date": "2026-12-28",
+    "category": "Sport",
+    "question": "Cliff Richard led a singalong on Centre Court during a Wimbledon rain delay.",
+    "answer": 1996,
+    "min": 1978,
+    "max": 2000,
+    "explainer": "Summer Holiday, with the crowd as backing singers."
+  },
+  {
+    "date": "2026-12-28",
+    "category": "Online",
+    "question": "Friends Reunited launched, and everyone looked up their old classmates.",
+    "answer": 2000,
+    "min": 1991,
+    "max": 2018,
+    "explainer": "Peak curiosity about what happened to the kid who sat behind you in maths."
+  },
+  {
+    "date": "2026-12-29",
+    "category": "Royals",
+    "question": "Prince Charles married Camilla Parker Bowles.",
+    "answer": 2005,
+    "min": 1986,
+    "max": 2012,
+    "explainer": "Put back a day so as not to clash with the Pope's funeral."
+  },
+  {
+    "date": "2026-12-29",
+    "category": "Money",
+    "question": "The plastic £5 note went into circulation.",
+    "answer": 2016,
+    "min": 2002,
+    "max": 2026,
+    "explainer": "Winston Churchill on the back, and it survives the washing machine."
+  },
+  {
+    "date": "2026-12-29",
+    "category": "TV",
+    "question": "\"Midsomer Murders\" first aired.",
+    "answer": 1997,
+    "min": 1993,
+    "max": 2017,
+    "explainer": "The deadliest place in England. Lovely villages, though."
+  },
+  {
+    "date": "2026-12-30",
+    "category": "Adverts",
+    "question": "An Old English Sheepdog first starred in a Dulux advert.",
+    "answer": 1961,
+    "min": 1942,
+    "max": 1968,
+    "explainer": "He wandered onto the set by accident. Now half of Britain calls the breed a Dulux dog."
+  },
+  {
+    "date": "2026-12-30",
+    "category": "Music",
+    "question": "Sandie Shaw won Eurovision, barefoot, with \"Puppet on a String\".",
+    "answer": 1967,
+    "min": 1961,
+    "max": 1989,
+    "explainer": "Britain's first Eurovision win."
+  },
+  {
+    "date": "2026-12-30",
+    "category": "Sport",
+    "question": "Rugby union turned professional.",
+    "answer": 1995,
+    "min": 1990,
+    "max": 2013,
+    "explainer": "After more than a century of strictly amateur rules. Officially, anyway."
+  },
+  {
+    "date": "2026-12-31",
+    "category": "Culture",
+    "question": "The Millennium Dome opened, on New Year's Eve.",
+    "answer": 1999,
+    "min": 1991,
+    "max": 2019,
+    "explainer": "The Queen held hands, rather awkwardly, for Auld Lang Syne."
+  },
+  {
+    "date": "2026-12-31",
+    "category": "TV",
+    "question": "Jools Holland's first New Year's Eve Hootenanny was broadcast.",
+    "answer": 1993,
+    "min": 1977,
+    "max": 2001,
+    "explainer": "Recorded weeks earlier, so the countdown to midnight is pretend."
+  },
+  {
+    "date": "2026-12-31",
+    "category": "Toys",
+    "question": "Action Man went on sale in Britain.",
+    "answer": 1966,
+    "min": 1947,
+    "max": 1971,
+    "explainer": "Eagle eyes and gripping hands came later."
+  },
+  {
+    "date": "2027-01-01",
+    "category": "Culture",
+    "question": "Euro notes and coins went into circulation in 12 countries, but not Britain.",
+    "answer": 2002,
+    "min": 1985,
+    "max": 2008,
+    "explainer": "Britain kept the pound."
+  },
+  {
+    "date": "2027-01-01",
+    "category": "Transport",
+    "question": "The Oyster card was introduced on London transport.",
+    "answer": 2003,
+    "min": 1981,
+    "max": 2007,
+    "explainer": "Touch in, touch out. And the eternal mystery of the unexpected penalty fare."
+  },
+  {
+    "date": "2027-01-01",
+    "category": "TV",
+    "question": "\"Mr. Bean\" first appeared on television, on New Year's Day.",
+    "answer": 1990,
+    "min": 1984,
+    "max": 2010,
+    "explainer": "Rowan Atkinson, a Mini, and hardly a word spoken."
+  },
+  {
+    "date": "2027-01-02",
+    "category": "TV",
+    "question": "\"Noel's House Party\" first aired.",
+    "answer": 1991,
+    "min": 1972,
+    "max": 1996,
+    "explainer": "Gotchas, the gunge tank and, eventually, Mr Blobby."
+  },
+  {
+    "date": "2027-01-02",
+    "category": "Gadgets",
+    "question": "Sega's Mega Drive went on sale in Britain.",
+    "answer": 1990,
+    "min": 1970,
+    "max": 1994,
+    "explainer": "Sonic arrived the following summer, and the console wars began."
+  },
+  {
+    "date": "2027-01-02",
+    "category": "Sport",
+    "question": "Rory McIlroy won his first major, the US Open, by eight shots.",
+    "answer": 2011,
+    "min": 2002,
+    "max": 2026,
+    "explainer": "Aged 22, and he made it look easy."
+  },
+  {
+    "date": "2027-01-03",
+    "category": "TV",
+    "question": "\"Blockbusters\" first aired, with Bob Holness.",
+    "answer": 1983,
+    "min": 1960,
+    "max": 1990,
+    "explainer": "Can I have a P please, Bob?"
+  },
+  {
+    "date": "2027-01-03",
+    "category": "Sport",
+    "question": "Europe beat the USA to win the Ryder Cup at The Belfry.",
+    "answer": 1985,
+    "min": 1980,
+    "max": 2004,
+    "explainer": "Sam Torrance holed the winning putt, arms aloft. America's first defeat in 28 years."
+  },
+  {
+    "date": "2027-01-03",
+    "category": "Shops",
+    "question": "Argos opened its first catalogue shops.",
+    "answer": 1973,
+    "min": 1956,
+    "max": 1982,
+    "explainer": "Laminated catalogue, tiny pen, slip of paper. Then the wait for your number to come up."
+  },
+  {
+    "date": "2027-01-04",
+    "category": "TV",
+    "question": "\"Button Moon\" first aired.",
+    "answer": 1980,
+    "min": 1965,
+    "max": 1987,
+    "explainer": "Mr Spoon travelled through space in a baked bean tin. Obviously."
+  },
+  {
+    "date": "2027-01-04",
+    "category": "Sport",
+    "question": "Colin McRae became World Rally Champion.",
+    "answer": 1995,
+    "min": 1978,
+    "max": 2004,
+    "explainer": "The youngest champion at the time, and the first from Britain."
+  },
+  {
+    "date": "2027-01-04",
+    "category": "Transport",
+    "question": "Heathrow's Terminal 5 opened, and promptly lost thousands of bags.",
+    "answer": 2008,
+    "min": 1990,
+    "max": 2018,
+    "explainer": "Hundreds of flights were cancelled in the first few days. It got better."
+  },
+  {
+    "date": "2027-01-05",
+    "category": "TV",
+    "question": "Colin Firth emerged from the lake in the BBC's \"Pride and Prejudice\".",
+    "answer": 1995,
+    "min": 1971,
+    "max": 2000,
+    "explainer": "A wet shirt the nation has never quite got over."
+  },
+  {
+    "date": "2027-01-05",
+    "category": "Sport",
+    "question": "Michael Thomas scored in the last minute at Anfield to win Arsenal the title.",
+    "answer": 1989,
+    "min": 1974,
+    "max": 1997,
+    "explainer": "It's up for grabs now! They needed to win by two. They did."
+  },
+  {
+    "date": "2027-01-05",
+    "category": "Shops",
+    "question": "Iceland opened its first shop, in Oswestry, selling loose frozen food.",
+    "answer": 1970,
+    "min": 1964,
+    "max": 1992,
+    "explainer": "Frozen peas scooped by the pound."
+  },
+  {
+    "date": "2027-01-06",
+    "category": "Brands",
+    "question": "Fairy Liquid went on sale.",
+    "answer": 1960,
+    "min": 1952,
+    "max": 1975,
+    "explainer": "Soft hands, long-lasting suds, and the empty bottles built a thousand Blue Peter rockets."
+  },
+  {
+    "date": "2027-01-06",
+    "category": "TV",
+    "question": "\"Danger Mouse\" first aired.",
+    "answer": 1981,
+    "min": 1959,
+    "max": 1985,
+    "explainer": "The world's greatest secret agent, and Penfold, his hamster sidekick."
+  },
+  {
+    "date": "2027-01-06",
+    "category": "Sport",
+    "question": "Stephen Hendry became the youngest world snooker champion, aged 21.",
+    "answer": 1990,
+    "min": 1980,
+    "max": 2008,
+    "explainer": "The first of his seven world titles."
+  },
+  {
+    "date": "2027-01-07",
+    "category": "Food & Drink",
+    "question": "PizzaExpress opened its first restaurant, in Wardour Street, Soho.",
+    "answer": 1965,
+    "min": 1947,
+    "max": 1970,
+    "explainer": "It started with slices sold through the front window on greaseproof paper."
+  },
+  {
+    "date": "2027-01-07",
+    "category": "Sport",
+    "question": "The first Great North Run took place.",
+    "answer": 1981,
+    "min": 1959,
+    "max": 1985,
+    "explainer": "Newcastle to South Shields, over the Tyne Bridge."
+  },
+  {
+    "date": "2027-01-07",
+    "category": "TV",
+    "question": "\"Phoenix Nights\" first aired.",
+    "answer": 2001,
+    "min": 1983,
+    "max": 2006,
+    "explainer": "Peter Kay's Bolton club, its bingo and its fire-damaged everything."
+  },
+  {
+    "date": "2027-01-08",
+    "category": "Royals",
+    "question": "King Charles III was crowned at Westminster Abbey.",
+    "answer": 2023,
+    "min": 1998,
+    "max": 2026,
+    "explainer": "The first coronation in 70 years."
+  },
+  {
+    "date": "2027-01-08",
+    "category": "Adverts",
+    "question": "J.R. Hartley went hunting for his book on fly fishing in a Yellow Pages advert.",
+    "answer": 1983,
+    "min": 1959,
+    "max": 1987,
+    "explainer": "The book didn't exist. So somebody went and wrote it."
+  },
+  {
+    "date": "2027-01-08",
+    "category": "Radio",
+    "question": "BBC Radio 5 Live launched.",
+    "answer": 1994,
+    "min": 1975,
+    "max": 2001,
+    "explainer": "News, sport, and the phone-ins after the match."
+  },
+  {
+    "date": "2027-01-09",
+    "category": "Food & Drink",
+    "question": "A VAT tribunal ruled that Jaffa Cakes are cakes, not biscuits.",
+    "answer": 1991,
+    "min": 1974,
+    "max": 1997,
+    "explainer": "McVitie's brought a giant one to the hearing. Cakes go hard when stale, biscuits go soft."
+  },
+  {
+    "date": "2027-01-09",
+    "category": "Sport",
+    "question": "Tyson Fury beat Wladimir Klitschko to become world heavyweight champion.",
+    "answer": 2015,
+    "min": 1999,
+    "max": 2023,
+    "explainer": "Then sang Aerosmith to his wife in the ring."
+  },
+  {
+    "date": "2027-01-09",
+    "category": "TV",
+    "question": "\"Men Behaving Badly\" first aired.",
+    "answer": 1992,
+    "min": 1977,
+    "max": 2000,
+    "explainer": "Gary and Tony, a fridge full of lager, and a lot of sofa."
+  },
+  {
+    "date": "2027-01-10",
+    "category": "Music",
+    "question": "Adam and the Ants went to number one with \"Stand and Deliver\".",
+    "answer": 1981,
+    "min": 1975,
+    "max": 2003,
+    "explainer": "Highwayman outfit, and a white stripe across the nose."
+  },
+  {
+    "date": "2027-01-10",
+    "category": "Books",
+    "question": "\"The Gruffalo\" was published.",
+    "answer": 1999,
+    "min": 1978,
+    "max": 2003,
+    "explainer": "Julia Donaldson's clever mouse outwits the whole wood."
+  },
+  {
+    "date": "2027-01-10",
+    "category": "Transport",
+    "question": "The Docklands Light Railway opened, with trains that have no drivers.",
+    "answer": 1987,
+    "min": 1983,
+    "max": 2008,
+    "explainer": "Kids still race for the front seat to pretend they're driving."
+  },
+  {
+    "date": "2027-01-11",
+    "category": "TV",
+    "question": "\"I'm a Celebrity... Get Me Out of Here!\" first aired.",
+    "answer": 2002,
+    "min": 1994,
+    "max": 2022,
+    "explainer": "Tony Blackburn won the first series. Bushtucker trials came as standard."
+  },
+  {
+    "date": "2027-01-11",
+    "category": "Food & Drink",
+    "question": "Pret A Manger opened its first shop, in Victoria, London.",
+    "answer": 1986,
+    "min": 1968,
+    "max": 1996,
+    "explainer": "Ready-made sandwiches, but posh ones. The lunch hour changed for good."
+  },
+  {
+    "date": "2027-01-11",
+    "category": "Sport",
+    "question": "Liverpool won the European Cup for the first time, in Rome.",
+    "answer": 1977,
+    "min": 1960,
+    "max": 1983,
+    "explainer": "The first of many big nights out in Europe."
+  },
+  {
+    "date": "2027-01-12",
+    "category": "Newspapers",
+    "question": "Eddy Shah launched the Today newspaper, in full colour.",
+    "answer": 1986,
+    "min": 1982,
+    "max": 2006,
+    "explainer": "The first national daily printed in colour."
+  },
+  {
+    "date": "2027-01-12",
+    "category": "Transport",
+    "question": "The Channel Tunnel opened.",
+    "answer": 1994,
+    "min": 1970,
+    "max": 1998,
+    "explainer": "Britain was joined to France by land for the first time since the Ice Age."
+  },
+  {
+    "date": "2027-01-12",
+    "category": "Sport",
+    "question": "Lennox Lewis became undisputed world heavyweight champion.",
+    "answer": 1999,
+    "min": 1984,
+    "max": 2006,
+    "explainer": "He beat Evander Holyfield on points, months after a disputed draw."
+  },
+  {
+    "date": "2027-01-13",
+    "category": "Sport",
+    "question": "The Grand National was declared void after a false start.",
+    "answer": 1993,
+    "min": 1989,
+    "max": 2017,
+    "explainer": "Esha Ness crossed the line first. Officially, nobody won."
+  },
+  {
+    "date": "2027-01-13",
+    "category": "Shops",
+    "question": "Next opened its first shops.",
+    "answer": 1982,
+    "min": 1957,
+    "max": 1987,
+    "explainer": "The old Hepworths menswear chain reinvented itself, and the high street got its smart-casual uniform."
+  },
+  {
+    "date": "2027-01-13",
+    "category": "TV",
+    "question": "\"Prime Suspect\" first aired, with Helen Mirren.",
+    "answer": 1991,
+    "min": 1987,
+    "max": 2013,
+    "explainer": "DCI Jane Tennison, and a landmark in TV drama."
+  },
+  {
+    "date": "2027-01-14",
+    "category": "Film",
+    "question": "\"Local Hero\", Bill Forsyth's film about an oil company and a Scottish village, was released.",
+    "answer": 1983,
+    "min": 1964,
+    "max": 1990,
+    "explainer": "Mark Knopfler's music, a red phone box and the northern lights."
+  },
+  {
+    "date": "2027-01-14",
+    "category": "Food & Drink",
+    "question": "Innocent sold its first smoothies, at a London music festival.",
+    "answer": 1999,
+    "min": 1984,
+    "max": 2006,
+    "explainer": "Bins marked YES and NO asked whether they should quit their jobs. YES won."
+  },
+  {
+    "date": "2027-01-14",
+    "category": "Books",
+    "question": "Jacqueline Wilson's \"The Story of Tracy Beaker\" was published.",
+    "answer": 1991,
+    "min": 1970,
+    "max": 1995,
+    "explainer": "The Dumping Ground, and a girl waiting for her mum."
+  },
+  {
+    "date": "2027-01-15",
+    "category": "Motors",
+    "question": "The breathalyser was introduced on Britain's roads.",
+    "answer": 1967,
+    "min": 1961,
+    "max": 1989,
+    "explainer": "Barbara Castle brought it in, and drink-driving deaths fell sharply."
+  },
+  {
+    "date": "2027-01-15",
+    "category": "Sport",
+    "question": "Björn Borg beat John McEnroe to win his fifth Wimbledon in a row.",
+    "answer": 1980,
+    "min": 1973,
+    "max": 2003,
+    "explainer": "That fourth-set tie-break went 18-16."
+  },
+  {
+    "date": "2027-01-15",
+    "category": "TV",
+    "question": "\"Strictly Come Dancing\" first aired.",
+    "answer": 2004,
+    "min": 1988,
+    "max": 2012,
+    "explainer": "Keeeep dancing! Sequins, paddles and the Strictly curse."
+  },
+  {
+    "date": "2027-01-16",
+    "category": "Shops",
+    "question": "B&Q opened its first store, in Southampton.",
+    "answer": 1969,
+    "min": 1945,
+    "max": 1973,
+    "explainer": "Named after its founders, Richard Block and David Quayle. Weekend DIY was never the same."
+  },
+  {
+    "date": "2027-01-16",
+    "category": "Sport",
+    "question": "Phil Taylor won his first world darts title.",
+    "answer": 1990,
+    "min": 1980,
+    "max": 2008,
+    "explainer": "The Power. He won 16 in all."
+  },
+  {
+    "date": "2027-01-16",
+    "category": "Music",
+    "question": "The Live 8 concerts were held in Hyde Park and around the world.",
+    "answer": 2005,
+    "min": 1981,
+    "max": 2009,
+    "explainer": "Twenty years after Live Aid, and Pink Floyd reformed for the day."
+  },
+  {
+    "date": "2027-01-17",
+    "category": "TV",
+    "question": "\"The Inbetweeners\" first aired.",
+    "answer": 2008,
+    "min": 1999,
+    "max": 2026,
+    "explainer": "Will's briefcase, Jay's tall stories, and a lot of cringing."
+  },
+  {
+    "date": "2027-01-17",
+    "category": "Sport",
+    "question": "Ellen MacArthur set the record for sailing solo non-stop around the world.",
+    "answer": 2005,
+    "min": 1986,
+    "max": 2012,
+    "explainer": "Seventy-one days alone on a trimaran."
+  },
+  {
+    "date": "2027-01-17",
+    "category": "Motors",
+    "question": "Ford launched the Fiesta.",
+    "answer": 1976,
+    "min": 1966,
+    "max": 1994,
+    "explainer": "Small, cheap, and soon on every driveway in Britain."
+  },
+  {
+    "date": "2027-01-18",
+    "category": "Online",
+    "question": "Skype launched, bringing free video calls.",
+    "answer": 2003,
+    "min": 1995,
+    "max": 2024,
+    "explainer": "Can you hear me? You've frozen. Can you hear me now?"
+  },
+  {
+    "date": "2027-01-18",
+    "category": "Film",
+    "question": "\"The Empire Strikes Back\" was released.",
+    "answer": 1980,
+    "min": 1973,
+    "max": 2003,
+    "explainer": "I am your father. Spoilers were easier to avoid back then."
+  },
+  {
+    "date": "2027-01-18",
+    "category": "Weather",
+    "question": "Britain baked in a long heatwave and a Minister for Drought was appointed.",
+    "answer": 1976,
+    "min": 1966,
+    "max": 1994,
+    "explainer": "Denis Howell. It rained almost straight away."
+  },
+  {
+    "date": "2027-01-19",
+    "category": "Sport",
+    "question": "Tom Daley won Olympic diving gold, then knitted in the stands.",
+    "answer": 2021,
+    "min": 1997,
+    "max": 2026,
+    "explainer": "At the Tokyo Games, held a year late."
+  },
+  {
+    "date": "2027-01-19",
+    "category": "TV",
+    "question": "\"University Challenge\" first aired, with Bamber Gascoigne.",
+    "answer": 1962,
+    "min": 1940,
+    "max": 1968,
+    "explainer": "'Your starter for ten.' Still going strong."
+  },
+  {
+    "date": "2027-01-19",
+    "category": "Motors",
+    "question": "British Leyland launched the Morris Marina.",
+    "answer": 1971,
+    "min": 1955,
+    "max": 1979,
+    "explainer": "Famous for its understeer. And its rust."
+  },
+  {
+    "date": "2027-01-20",
+    "category": "Toys",
+    "question": "The Rubik's Cube went on sale in Britain.",
+    "answer": 1980,
+    "min": 1961,
+    "max": 1985,
+    "explainer": "Millions sold. Most were solved by peeling the stickers off."
+  },
+  {
+    "date": "2027-01-20",
+    "category": "Music",
+    "question": "\"The Tube\", Channel 4's live music show, first aired.",
+    "answer": 1982,
+    "min": 1957,
+    "max": 1987,
+    "explainer": "Jools Holland and Paula Yates, live from Newcastle."
+  },
+  {
+    "date": "2027-01-20",
+    "category": "Theatre",
+    "question": "\"Les Misérables\" opened in London.",
+    "answer": 1985,
+    "min": 1967,
+    "max": 1994,
+    "explainer": "The critics hated it. Audiences have been weeping ever since."
+  },
+  {
+    "date": "2027-01-21",
+    "category": "Online",
+    "question": "The very first YouTube video, 'Me at the zoo', was uploaded.",
+    "answer": 2005,
+    "min": 1986,
+    "max": 2012,
+    "explainer": "Nineteen seconds about elephants. Billions of hours have followed."
+  },
+  {
+    "date": "2027-01-21",
+    "category": "Sport",
+    "question": "Wales reached the semi-finals of the European Championship.",
+    "answer": 2016,
+    "min": 1995,
+    "max": 2022,
+    "explainer": "Hal Robson-Kanu's Cruyff turn against Belgium. Don't take me home."
+  },
+  {
+    "date": "2027-01-21",
+    "category": "TV",
+    "question": "\"Emmerdale Farm\" first aired on ITV.",
+    "answer": 1972,
+    "min": 1951,
+    "max": 1978,
+    "explainer": "The farm was later dropped from the title. The plane crash came much later."
+  },
+  {
+    "date": "2027-01-22",
+    "category": "Food & Drink",
+    "question": "Burger King opened its first UK restaurant, in London's West End.",
+    "answer": 1977,
+    "min": 1973,
+    "max": 1999,
+    "explainer": "Home of the Whopper, three years behind McDonald's."
+  },
+  {
+    "date": "2027-01-22",
+    "category": "Royals",
+    "question": "The Queen's Golden Jubilee was celebrated, with Brian May playing on the palace roof.",
+    "answer": 2002,
+    "min": 1994,
+    "max": 2022,
+    "explainer": "God Save the Queen on electric guitar. Very loud."
+  },
+  {
+    "date": "2027-01-22",
+    "category": "Film",
+    "question": "\"Spice World\" was released.",
+    "answer": 1997,
+    "min": 1993,
+    "max": 2017,
+    "explainer": "A Union Jack bus, five Spice Girls and Richard E. Grant. It made a fortune."
+  },
+  {
+    "date": "2027-01-23",
+    "category": "Adverts",
+    "question": "Ronseal's adverts first promised it 'does exactly what it says on the tin'.",
+    "answer": 1994,
+    "min": 1986,
+    "max": 2010,
+    "explainer": "A slogan so plain it became an everyday saying."
+  },
+  {
+    "date": "2027-01-23",
+    "category": "Sport",
+    "question": "England beat Germany 5-1 in Munich.",
+    "answer": 2001,
+    "min": 1982,
+    "max": 2011,
+    "explainer": "Michael Owen got a hat-trick. Even Emile Heskey scored."
+  },
+  {
+    "date": "2027-01-23",
+    "category": "TV",
+    "question": "\"Downton Abbey\" first aired.",
+    "answer": 2010,
+    "min": 2002,
+    "max": 2026,
+    "explainer": "Upstairs, downstairs, and the Dowager Countess's very best put-downs."
+  },
+  {
+    "date": "2027-01-24",
+    "category": "Online",
+    "question": "The New York Times bought Wordle.",
+    "answer": 2022,
+    "min": 2000,
+    "max": 2026,
+    "explainer": "A game made for a partner went viral and sold for seven figures. GuffBot is open to offers."
+  },
+  {
+    "date": "2027-01-24",
+    "category": "Sport",
+    "question": "Eric Cantona kung-fu kicked a fan at Selhurst Park.",
+    "answer": 1995,
+    "min": 1991,
+    "max": 2013,
+    "explainer": "Banned for eight months. Then came the seagulls and the trawler."
+  },
+  {
+    "date": "2027-01-24",
+    "category": "Music",
+    "question": "\"The Old Grey Whistle Test\" first aired.",
+    "answer": 1971,
+    "min": 1965,
+    "max": 1994,
+    "explainer": "Whispering Bob Harris and very serious rock."
+  },
+  {
+    "date": "2027-01-25",
+    "category": "Food & Drink",
+    "question": "Bird's launched Angel Delight.",
+    "answer": 1967,
+    "min": 1950,
+    "max": 1974,
+    "explainer": "Butterscotch whip from a packet, and a pudding-time icon was born."
+  },
+  {
+    "date": "2027-01-25",
+    "category": "Sport",
+    "question": "Chris Boardman won Olympic pursuit gold on his futuristic Lotus bike.",
+    "answer": 1992,
+    "min": 1988,
+    "max": 2015,
+    "explainer": "Britain's first Olympic cycling gold in 72 years."
+  },
+  {
+    "date": "2027-01-25",
+    "category": "TV",
+    "question": "\"Sherlock\" first aired, with Benedict Cumberbatch.",
+    "answer": 2010,
+    "min": 1987,
+    "max": 2016,
+    "explainer": "Text messages, nicotine patches and a very nice coat."
+  },
+  {
+    "date": "2027-01-26",
+    "category": "Motors",
+    "question": "Ford launched the Escort.",
+    "answer": 1968,
+    "min": 1962,
+    "max": 1991,
+    "explainer": "On the rally stages and in every driving school in the land."
+  },
+  {
+    "date": "2027-01-26",
+    "category": "Film",
+    "question": "\"The Railway Children\" was released.",
+    "answer": 1970,
+    "min": 1955,
+    "max": 1978,
+    "explainer": "Daddy, my daddy! Have a hanky ready."
+  },
+  {
+    "date": "2027-01-26",
+    "category": "Sport",
+    "question": "Rachael Blackmore became the first woman to ride the winner of the Grand National.",
+    "answer": 2021,
+    "min": 2002,
+    "max": 2026,
+    "explainer": "On Minella Times, with no crowd there to see it."
+  },
+  {
+    "date": "2027-01-27",
+    "category": "Online",
+    "question": "eBay launched its British website.",
+    "answer": 1999,
+    "min": 1980,
+    "max": 2004,
+    "explainer": "Going once, going twice, sold to whoever sniped it in the last ten seconds."
+  },
+  {
+    "date": "2027-01-27",
+    "category": "TV",
+    "question": "\"QI\" first aired, with Stephen Fry.",
+    "answer": 2003,
+    "min": 1981,
+    "max": 2007,
+    "explainer": "Klaxons for the obvious answers. Alan Davies set off most of them."
+  },
+  {
+    "date": "2027-01-27",
+    "category": "Sport",
+    "question": "Steve Davis won the World Snooker Championship for the first time.",
+    "answer": 1981,
+    "min": 1974,
+    "max": 1996,
+    "explainer": "The first of six. Interesting."
+  },
+  {
+    "date": "2027-01-28",
+    "category": "Film",
+    "question": "\"Mamma Mia!\", the ABBA film, was released.",
+    "answer": 2008,
+    "min": 2000,
+    "max": 2026,
+    "explainer": "Pierce Brosnan singing. Bravely, it must be said."
+  },
+  {
+    "date": "2027-01-28",
+    "category": "Food & Drink",
+    "question": "Greggs launched its vegan sausage roll.",
+    "answer": 2019,
+    "min": 2000,
+    "max": 2026,
+    "explainer": "Piers Morgan was furious. It sold out anyway."
+  },
+  {
+    "date": "2027-01-28",
+    "category": "Sport",
+    "question": "Graham Gooch scored 333 against India at Lord's.",
+    "answer": 1990,
+    "min": 1980,
+    "max": 2008,
+    "explainer": "Then made another 123 in the second innings, for good measure."
+  },
+  {
+    "date": "2027-01-29",
+    "category": "Gadgets",
+    "question": "Sinclair launched the ZX81 home computer.",
+    "answer": 1981,
+    "min": 1975,
+    "max": 2003,
+    "explainer": "One kilobyte of memory, and a RAM pack that wobbled and crashed everything."
+  },
+  {
+    "date": "2027-01-29",
+    "category": "Sport",
+    "question": "Scotland beat England at Murrayfield to win rugby's Grand Slam.",
+    "answer": 1990,
+    "min": 1972,
+    "max": 1995,
+    "explainer": "David Sole's slow walk onto the pitch set the tone."
+  },
+  {
+    "date": "2027-01-29",
+    "category": "TV",
+    "question": "\"Jackanory\" first aired.",
+    "answer": 1965,
+    "min": 1957,
+    "max": 1987,
+    "explainer": "A comfy chair and a good story. Simple and brilliant."
+  },
+  {
+    "date": "2027-01-30",
+    "category": "Books",
+    "question": "Terry Pratchett's first Discworld novel, \"The Colour of Magic\", was published.",
+    "answer": 1983,
+    "min": 1975,
+    "max": 1999,
+    "explainer": "A flat world on four elephants, on the back of a giant turtle."
+  },
+  {
+    "date": "2027-01-30",
+    "category": "Shops",
+    "question": "Tim Waterstone opened his first bookshop, in London.",
+    "answer": 1982,
+    "min": 1962,
+    "max": 1988,
+    "explainer": "He had been sacked by WHSmith, so he started a rival. It worked out."
+  },
+  {
+    "date": "2027-01-30",
+    "category": "Music",
+    "question": "Joy Division released \"Love Will Tear Us Apart\".",
+    "answer": 1980,
+    "min": 1961,
+    "max": 1985,
+    "explainer": "Manchester's finest, and a song that still sounds like nothing else."
+  },
+  {
+    "date": "2027-01-31",
+    "category": "Sport",
+    "question": "Jonathan Edwards set the triple jump world record, in Gothenburg.",
+    "answer": 1995,
+    "min": 1973,
+    "max": 2001,
+    "explainer": "18.29 metres. It has stood for decades."
+  },
+  {
+    "date": "2027-01-31",
+    "category": "Motors",
+    "question": "Wearing a seatbelt in the front seat became the law.",
+    "answer": 1983,
+    "min": 1959,
+    "max": 1987,
+    "explainer": "Clunk click, every trip, as the adverts had been saying for years."
+  },
+  {
+    "date": "2027-01-31",
+    "category": "Film",
+    "question": "\"Paddington\", the film, was released.",
+    "answer": 2014,
+    "min": 1999,
+    "max": 2022,
+    "explainer": "Marmalade sandwiches, a hard stare, and Nicole Kidman as a villain."
+  },
+  {
+    "date": "2027-02-01",
+    "category": "Sport",
+    "question": "Coventry City beat Tottenham to win the FA Cup.",
+    "answer": 1987,
+    "min": 1967,
+    "max": 1991,
+    "explainer": "Keith Houchen's diving header, and the club's only major trophy."
+  },
+  {
+    "date": "2027-02-01",
+    "category": "Online",
+    "question": "Deliveroo was founded, in London.",
+    "answer": 2013,
+    "min": 1997,
+    "max": 2026,
+    "explainer": "Restaurant food at the door, brought by a cyclist in teal."
+  },
+  {
+    "date": "2027-02-01",
+    "category": "Newspapers",
+    "question": "The i newspaper was launched.",
+    "answer": 2010,
+    "min": 1990,
+    "max": 2018,
+    "explainer": "A slimmed-down sister of The Independent, for 20p."
+  },
+  {
+    "date": "2027-02-02",
+    "category": "Food & Drink",
+    "question": "Quorn went on sale in supermarkets.",
+    "answer": 1985,
+    "min": 1976,
+    "max": 2002,
+    "explainer": "Made from a fungus. Mycoprotein, if you want to sound clever."
+  },
+  {
+    "date": "2027-02-02",
+    "category": "Music",
+    "question": "Robson & Jerome took \"Unchained Melody\" to number one.",
+    "answer": 1995,
+    "min": 1973,
+    "max": 2001,
+    "explainer": "Two soldiers from Soldier Soldier. Simon Cowell's first big hit."
+  },
+  {
+    "date": "2027-02-02",
+    "category": "Sport",
+    "question": "Ronnie O'Sullivan made a maximum 147 break in just over five minutes.",
+    "answer": 1997,
+    "min": 1980,
+    "max": 2002,
+    "explainer": "Under nine seconds a shot."
+  },
+  {
+    "date": "2027-02-03",
+    "category": "Gadgets",
+    "question": "Apple launched the first Macintosh computer.",
+    "answer": 1984,
+    "min": 1962,
+    "max": 1990,
+    "explainer": "Unveiled with a famous advert borrowing from Orwell's Nineteen Eighty-Four."
+  },
+  {
+    "date": "2027-02-03",
+    "category": "TV",
+    "question": "\"Minder\" first aired, with George Cole as Arthur Daley.",
+    "answer": 1979,
+    "min": 1959,
+    "max": 1985,
+    "explainer": "'Er indoors, a lock-up full of dodgy gear, and Terry doing the heavy lifting."
+  },
+  {
+    "date": "2027-02-03",
+    "category": "Books",
+    "question": "Roald Dahl's \"The BFG\" was published.",
+    "answer": 1982,
+    "min": 1962,
+    "max": 1988,
+    "explainer": "Snozzcumbers and whizzpoppers."
   }
 ]

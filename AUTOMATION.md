@@ -53,6 +53,19 @@ git diff                 # check index.html + _redirects changes
 ```
 To send the site back to PubQuiz Daily again, restore the one line in `_redirects`.
 
+## Running out of questions
+- A daily GitHub Action (`.github/workflows/question-stock.yml`) reads the
+  published sheet and opens an issue titled "Whenly questions running out"
+  when fewer than 14 days of questions are left. Close it once the next batch
+  is in.
+- If the sheet does run dry, the game replays a day from at least two months
+  ago (a different one each day). It never shows a future day's questions,
+  and a future `?date=` in the address is ignored.
+- Dec 2026: the sheet ran out after 30 Nov and the game repeated 30 Nov's
+  questions for three days. The 1 to 2 Dec rows hold those same three
+  questions, so the archive matches what was played; new questions run from
+  3 Dec to 3 Feb 2027.
+
 ## Keeping it hands-off
 - Questions are added in batches, so the routine is: drop a new batch into
   `whenly-question-drafts.json` → `npm run draft-questions` → `npm run add-images`.

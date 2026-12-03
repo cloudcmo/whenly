@@ -37,15 +37,20 @@ async function main() {
 
   // Map each date -> queue of empty-question row numbers, in sheet order.
   const emptyByDate = {};
+  const inSheet = new Set(); // "date|question" already in the sheet
   rows.forEach((r, i) => {
     const date = (r[0] || '').trim();
     const question = (r[2] || '').trim();
     if (date && !question) (emptyByDate[date] ||= []).push(i + 2);
+    if (date && question) inSheet.add(`${date}|${question}`);
   });
 
   const updates = [];
   const noSlot = [];
+  let alreadyIn = 0;
   for (const d of drafts) {
+    // Earlier batches that are already in the sheet: skip quietly.
+    if (inSheet.has(`${(d.date || '').trim()}|${(d.question || '').trim()}`)) { alreadyIn++; continue; }
     const slots = emptyByDate[(d.date || '').trim()];
     if (!slots || !slots.length) { noSlot.push(`${d.date} — "${(d.question||'').slice(0,40)}…"`); continue; }
     const row = slots.shift();
@@ -54,6 +59,7 @@ async function main() {
   }
 
   console.log('');
+  if (alreadyIn) console.log(`${alreadyIn} draft(s) are already in the sheet, skipped.`);
   console.log(`${DRY_RUN ? '[DRY RUN] Would fill' : 'Filling'} ${updates.length} slot(s) on tab "${tab}".`);
   if (DRY_RUN) updates.forEach(u => console.log(`   row ${u._row}: ${String(u._q).slice(0,55)}`));
 
