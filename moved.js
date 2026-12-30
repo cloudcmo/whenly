@@ -4,14 +4,14 @@
      into the URL hash and send the browser to the new address. PHASE "silent"
      goes at once; PHASE "notice" goes via /moved.html, which shows "this game
      has moved, update your bookmark" and forwards after a few seconds.
-     Flip PHASE to "notice" on Thu 12 Nov 2026 (see the consolidation plan).
+     Flipped to "notice" on 30 Dec 2026 (planned for 12 Nov).
    - On the NEW host: write any ABSENT keys from the hash into localStorage
      (never overwrites), then drop guffmove from the hash, leaving #guff=<id>
      for the guff bar. Runs before the page's own scripts. */
 (function () {
   var OLD = ["whenly.co.uk", "www.whenly.co.uk"];
   var NEW = "https://whenly.carlosfandango.net";
-  var PHASE = "silent";
+  var PHASE = "notice";
   var SECS = 6;
 
   function b64url(s) { return btoa(unescape(encodeURIComponent(s))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, ""); }
